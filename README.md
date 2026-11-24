@@ -128,6 +128,7 @@ python3 -m venv /tmp/opencode/venv
 - [Guia para moviles](docs/guia-movil.md)
 - [Verificacion y CI](docs/verificacion-ci.md)
 - [Apps recomendadas](docs/apps-recomendadas.md)
+- [Control visual por entorno (UI-TARS / Android)](docs/control-visual-por-entorno.md)
 - [Solucion de problemas](docs/troubleshooting.md)
 - [Mochila digital](docs/mochila-digital.md)
 - [Personalizacion multi-dispositivo](docs/personalizacion-multi-dispositivo.md)

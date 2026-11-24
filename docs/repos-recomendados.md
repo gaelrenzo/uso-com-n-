@@ -30,6 +30,17 @@ Implementado: ver la seccion "Instalacion con chezmoi" del README (`home/` es la
 | [adrianogil/awesome-termux](https://github.com/adrianogil/awesome-termux) | Lista general por categorias (apps, lenguajes, utilidades). |
 | [T4P4N/Awesome-Termux](https://github.com/T4P4N/Awesome-Termux) | Scripts, shells, Termux-WebUI, Termux-ADB. |
 
+## Agentes visuales de control de interfaz
+
+La elección depende del dispositivo que se va a manejar: UI-TARS Desktop para equipos
+de escritorio y AgentCPM-GUI para teléfonos Android. La guía de integración y los
+requisitos están en [control visual por entorno](control-visual-por-entorno.md).
+
+| Repo | Entorno | Para qué sirve en UCN |
+|------|----------|-----------------------|
+| [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) | macOS / Windows, escritorio de un monitor | Agente visual para operar aplicaciones del escritorio con UI-TARS. Requiere configurar un modelo/endpoint; revisar permisos de accesibilidad y captura de pantalla. |
+| [OpenBMB/AgentCPM-GUI](https://github.com/OpenBMB/AgentCPM-GUI) | Android | Modelo/agente visual que localiza controles en capturas y predice toques, deslizamientos y texto en coordenadas normalizadas. Requiere instalar dependencias, descargar el modelo e integrarlo con un puente de ejecución Android; no es una app Android lista para instalar. |
+
 ## Ingenieria electronica
 
 Ver [repos-ingenieria-electromecanica.md](repos-ingenieria-electromecanica.md) (OpenPLC, Modbus, KiCad, SPICE).
