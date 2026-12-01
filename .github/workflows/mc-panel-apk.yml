@@ -38,7 +38,7 @@ jobs:
 
       # Misma clave de firma entre compilaciones: el APK nuevo se instala encima del anterior
       - name: Clave de firma debug persistente
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.android/debug.keystore
           key: mc-panel-debug-keystore
